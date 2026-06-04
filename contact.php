@@ -35,12 +35,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div class="contact-info-card">
                 <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
                 <h4>Visit Us</h4>
-                <p>123 Business Avenue, Suite 500<br>New York, NY 10001</p>
+                <p>Saket Metro Gate 2<br>Near Western Marg</p>
             </div>
             <div class="contact-info-card">
                 <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
                 <h4>Call Us</h4>
-                <p>+1 (555) 234-5678<br>Mon - Fri, 9am - 6pm EST</p>
+                <p>+91 7290999923<br>Mon - Fri, 9am - 6pm EST</p>
             </div>
             <div class="contact-info-card">
                 <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
@@ -94,7 +94,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <div class="form-row">
                         <div class="form-group">
                             <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000">
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 7290999923">
                         </div>
                         <div class="form-group">
                             <label for="company">Company Name</label>

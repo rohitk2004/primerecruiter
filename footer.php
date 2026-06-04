@@ -32,8 +32,8 @@
             <div class="footer-col">
                 <h4>Contact Info</h4>
                 <ul class="footer-contact">
-                    <li><i class="fas fa-map-marker-alt"></i> 123 Business Avenue, Suite 500<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; New York, NY 10001</li>
-                    <li><i class="fas fa-phone"></i> +1 (555) 234-5678</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Saket Metro Gate 2<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Near Western Marg</li>
+                    <li><i class="fas fa-phone"></i> +91 7290999923</li>
                     <li><i class="fas fa-envelope"></i> info@primerecruiter.com</li>
                 </ul>
             </div>

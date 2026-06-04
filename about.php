@@ -110,64 +110,6 @@ include 'header.php';
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team-section">
-        <div class="section-header">
-            <span class="section-tag">Leadership</span>
-            <h2 class="section-title">Meet Our Team</h2>
-            <p class="section-subtitle">The experts behind every successful placement</p>
-        </div>
-        <div class="team-grid">
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="team1.png" alt="Sarah Mitchell, CEO">
-                    <div class="team-overlay">
-                        <div class="team-socials">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="team-info">
-                    <h4>Sarah Mitchell</h4>
-                    <span>Chief Executive Officer</span>
-                    <p>20+ years in executive search. Former VP of Talent at Goldman Sachs.</p>
-                </div>
-            </div>
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="team2.png" alt="James Anderson, COO">
-                    <div class="team-overlay">
-                        <div class="team-socials">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="team-info">
-                    <h4>James Anderson</h4>
-                    <span>Chief Operating Officer</span>
-                    <p>Strategic operations leader with deep expertise in scaling recruitment firms globally.</p>
-                </div>
-            </div>
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="team3.png" alt="Emily Chen, Head of Talent">
-                    <div class="team-overlay">
-                        <div class="team-socials">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="team-info">
-                    <h4>Emily Chen</h4>
-                    <span>Head of Talent Acquisition</span>
-                    <p>Pioneered our AI-driven sourcing platform. Former recruiter at Google and Meta.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- CTA Banner -->
     <section class="cta-section">

@@ -202,7 +202,7 @@ include 'header.php';
             <p>Let's discuss how PrimeRecruiter can accelerate your talent acquisition and transform your organization.</p>
             <div class="cta-buttons">
                 <a href="contact.php" class="btn-primary btn-lg"><i class="fas fa-paper-plane"></i> Get Started Today</a>
-                <a href="tel:+15552345678" class="btn-outline btn-lg"><i class="fas fa-phone"></i> Call Us Now</a>
+                <a href="tel:+917290999923" class="btn-outline btn-lg"><i class="fas fa-phone"></i> Call Us Now</a>
             </div>
         </div>
     </section>
